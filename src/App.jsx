@@ -769,6 +769,16 @@ const RECENT_UPDATES_MAX = 5
 
 const RECENT_UPDATES_ITEMS = [
   {
+    key: '2026-12-20-eacl-2027',
+    isoDate: '2026-12-20',
+    date: 'December 20, 2026',
+    body: (
+      <>
+        Our paper on a speech act typology of LLM agent failures in enterprise deployment was accepted to the EACL 2027 Industry Track.
+      </>
+    ),
+  },
+  {
     key: '2026-11-16-kusabi',
     isoDate: '2026-11-16',
     date: 'November 16, 2026',
@@ -901,7 +911,7 @@ const PUBLICATION_CARDS = [
   { category: 'pending', order: 8, title: 'Simplified Before Automated: Social Media, Finish, and the Reception of Generative Images', authors: 'Catapang, J.K.', monthYear: 'Submitted', venue: '—', citation: 'Catapang, J.K. (submitted). <em>Simplified Before Automated: Social Media, Finish, and the Reception of Generative Images</em>.', pdfUrl: '', tags: ['LLMs', 'AI ethics & governance', 'Computational sociolinguistics'], sdgs: [8, 9, 10] },
   { category: 'pending', order: 1, title: 'Conyo English', authors: 'Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S.', monthYear: 'In press · To be published December 2026', venue: 'Journal of English and Applied Linguistics, DLSU', citation: 'Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S. (in press). <em>Conyo English</em>. Journal of English and Applied Linguistics. De La Salle University.', pdfUrl: '/publications/conyo-english.pdf', tags: ['World Englishes', 'Computational sociolinguistics'], sdgs: [4, 10] },
   { category: 'pending', order: 3, title: 'Orthogonality Is Not Disentanglement: Read Concepts with Filters, Not Patterns', authors: 'Catapang, J.K.', monthYear: 'Submitted', venue: '—', citation: 'Catapang, J.K. (submitted). <em>Orthogonality Is Not Disentanglement: Read Concepts with Filters, Not Patterns</em>.', pdfUrl: '/publications/orthogonality-is-not-disentanglement.pdf', codeUrl: 'https://github.com/jcatapang/car-orthogonality', tags: ['LLMs', 'Interpretability', 'AI safety & evaluation'], sdgs: [5, 10, 16] },
-  { category: 'pending', order: 2, title: 'A Speech Act Typology of LLM Agent Failures in Enterprise Deployment', authors: 'Catapang, J.K., Nguyen, K.N., Benyous, K.B., Abrol, R., Cooray, R.', monthYear: 'Accepted', venue: 'EACL 2027', citation: 'Catapang, J.K., Nguyen, K.N., Benyous, K.B., Abrol, R., Cooray, R. (accepted). <em>A Speech Act Typology of LLM Agent Failures in Enterprise Deployment</em>. EACL 2027.', pdfUrl: '', tags: ['LLMs', 'AI safety & evaluation'], sdgs: [9, 16] },
+  { category: 'pending', order: 2, title: 'A Speech Act Typology of LLM Agent Failures in Enterprise Deployment', authors: 'Catapang, J.K., Nguyen, K.N., Benyous, K.B., Abrol, R., Cooray, R.', monthYear: 'Accepted', venue: 'EACL 2027 Industry Track', citation: 'Catapang, J.K., Nguyen, K.N., Benyous, K.B., Abrol, R., Cooray, R. (accepted). <em>A Speech Act Typology of LLM Agent Failures in Enterprise Deployment</em>. EACL 2027 Industry Track.', pdfUrl: '', tags: ['LLMs', 'AI safety & evaluation'], sdgs: [9, 16] },
   { category: 'pending', order: 4, title: 'Finkish Machines', authors: 'Catapang, J.K.', monthYear: 'Submitted', venue: '—', citation: 'Catapang, J.K. (submitted). <em>Finkish Machines</em>.', pdfUrl: '', tags: ['AI ethics & governance'] },
   { category: 'pending', order: 5, title: 'Self-Exercise Without Self-Government: Thinking for Yourself When Better Judgment Is No Longer Scarce', authors: 'Catapang, J.K.', monthYear: 'Submitted', venue: '—', citation: 'Catapang, J.K. (submitted). <em>Self-Exercise Without Self-Government: Thinking for Yourself When Better Judgment Is No Longer Scarce</em>.', pdfUrl: '', tags: ['AI ethics & governance'] },
   { category: 'pending', order: 6, title: 'Overruling the Editor: Large Language Model Proofreading and the Authority of Published Asian Englishes', authors: 'Catapang, J.K.', monthYear: 'Submitted', venue: '—', citation: 'Catapang, J.K. (submitted). <em>Overruling the Editor: Large Language Model Proofreading and the Authority of Published Asian Englishes</em>.', pdfUrl: '', tags: ['LLMs', 'AI ethics & governance', 'World Englishes'] },
@@ -1463,7 +1473,7 @@ export default function App() {
 
           <Section id="grants" title="Grants and Funding">
             <div className="p-5 rounded border border-gray-200 dark:border-charcoal-700 bg-white dark:bg-charcoal-950">
-              <h4 className="font-sans text-base font-semibold m-0 mb-2">UP ISC Research Grant 2026–2028</h4>
+              <h4 className="font-sans text-base font-semibold m-0 mb-2">UP ISC Research Grant 2027–2028</h4>
               <p className="text-[0.95rem] m-0">
                 UP Intelligent Systems Center. Research Project: Design, Development, and Evaluation of a Filipino Conversational Agent for the Self-management of Type 2 Diabetes Mellitus. Co-investigator.
               </p>
