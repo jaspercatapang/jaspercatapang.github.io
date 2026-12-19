@@ -326,7 +326,9 @@
   html.motion .status.in .dot { opacity: 1; scale: 1; }
   html.motion .status.in li::before { transform: none; }
   .status li:nth-child(2) .dot { transition-delay: .3s; } .status li:nth-child(3) .dot { transition-delay: .6s; } .status li:nth-child(4) .dot { transition-delay: .9s; }
+  .status li:nth-child(5) .dot { transition-delay: 1.2s; } .status li:nth-child(6) .dot { transition-delay: 1.5s; }
   .status li:nth-child(1)::before { transition-delay: .12s; } .status li:nth-child(2)::before { transition-delay: .42s; } .status li:nth-child(3)::before { transition-delay: .72s; }
+  .status li:nth-child(4)::before { transition-delay: 1.02s; } .status li:nth-child(5)::before { transition-delay: 1.32s; }
 </style>
 </head>
 <body>
@@ -466,7 +468,7 @@
       <figure><img src="img/evo2.webp" alt="Second concept in pastel green with ears" loading="lazy"><figcaption><b>2. Softer</b>Pastel colours, rounded edges, small "ears".</figcaption></figure>
       <figure><img src="img/evo3.webp" alt="Taller concept with a portrait screen" loading="lazy"><figcaption><b>3. Taller</b>A portrait screen, so it can be a computer too.</figcaption></figure>
       <figure><img src="img/evo4.webp" alt="Concept with a folding carry handle" loading="lazy"><figcaption><b>4. Portable</b>A carry handle, dials and an antenna.</figcaption></figure>
-      <figure><img src="img/sleep.webp" alt="The final Kusabi on a desk" loading="lazy"><figcaption><b>5. Kusabi</b>The final design, ready for 3D printing.</figcaption></figure>
+      <figure><img src="img/sleep.webp" alt="The final Kusabi on a desk" loading="lazy"><figcaption><b>5. Kusabi</b>The final design, now being printed.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -480,7 +482,7 @@
 
     <div class="facts">
       <div class="fact"><b>7</b><span>shell iterations</span></div>
-      <div class="fact"><b>12</b><span>circuit board revisions</span></div>
+      <div class="fact"><b>13</b><span>circuit board revisions</span></div>
       <div class="fact"><b>7</b><span>custom boards in one robot</span></div>
       <div class="fact"><b>1</b><span>designer, with an AI assistant</span></div>
     </div>
@@ -497,7 +499,7 @@
     <ul>
       <li><strong>Industrial design.</strong> Concept renders and a small brand system, from my sketches and direction.</li>
       <li><strong>Mechanical design.</strong> A 3D-printable shell, refined over seven versions for fit, access to the battery and ports, and printability.</li>
-      <li><strong>Electronics.</strong> A custom motion controller and six small satellite boards for the buttons, dials, lights, edge sensors and microphone, ready for factory assembly.</li>
+      <li><strong>Electronics.</strong> A custom motion controller and six small satellite boards for the buttons, dials, lights, edge sensors and microphone, revised after an expert review and sent for factory assembly.</li>
       <li><strong>Film.</strong> The launch film above, rendered in Blender with captions, effects and a sung sonic logo.</li>
     </ul>
     <h3>The software is mine</h3>
@@ -530,21 +532,47 @@
       <figure><img src="img/schematic_after.webp" alt="Redacted excerpt of the redrawn schematic: the same motor driver circuit drawn with wires connecting the parts" loading="lazy"><figcaption><b>After:</b> the same circuit, redrawn with real wires. Same parts, same connections, and now a person can follow it.</figcaption></figure>
     </div>
     <p class="figcap">Excerpts from the motor driver sheet. Part names, values and signal names are blacked out.</p>
-    <div class="note">The pattern so far: AI tools are strong at producing each piece, and weaker at the relationships between pieces. They also produce work that is technically correct but shaped for other machines, not for the people who have to check it. That is where a human, or a second checker, earns their keep.</div>
+    <div class="note">The pattern so far: AI tools are strong at producing each piece, and weaker at the relationships between pieces. They also produce work that is technically correct but shaped for other machines, not for the people who have to check it. That is where a human, or a second checker, earns their keep. And passing the checks is not the same as being good: the checks measure rules, and the expert was measuring judgement.</div>
 
     <h3>A second pair of (human) eyes</h3>
-    <p>Before anything is manufactured, the electronics are being reviewed by a veteran circuit engineer with more than 30 years of experience designing electronics, including world-first consumer devices. Besides the usual list of fixes, I asked for something extra: notes on what looks unusually good, unusually odd, or simply wrong for a human designer. Those notes become data on where AI-assisted design holds up and where it doesn't.</p>
+    <p>Before anything was manufactured, the electronics were reviewed by a veteran circuit engineer with more than 30 years of experience designing electronics, including world-first consumer devices. The report came back as a plain engineering review: a list of findings, no comment on how the design was made, and almost no praise beyond pass marks on the manufacturing rules.</p>
+
+    <h3>What the expert found</h3>
+    <p>The design had passed its automated checks before the review. The review still returned 18 findings: 2 on the circuit itself and 16 on the board layout, most of them rated high.</p>
+    <ul>
+      <li><strong>Right connections, weak layout.</strong> Which part connects to which was almost entirely correct. Where the parts sat, how wide the copper was and how current flowed back was not.</li>
+      <li><strong>One size for everything.</strong> The same thin trace carried motor power and logic signals, one via size was used throughout, and the manufacturing rules were set to the factory's minimum everywhere. Defaults, not choices.</li>
+      <li><strong>Right net, wrong place.</strong> Capacitors were connected to the correct pins on paper but placed too far away to do their job. The design notes even described the correct placement; the board did not follow them.</li>
+      <li><strong>A layer connected to nothing.</strong> One of the four copper layers was not attached to any signal. The checks did not flag it; the reviewer saw it at once.</li>
+      <li><strong>The checks passed all of it.</strong> None of the serious findings were things an automated check looks for.</li>
+    </ul>
+    <p>I did not take every point as given. A few suggestions were checked against the parts' datasheets and handled differently, and a follow-up question to the reviewer brought three more findings. Asking before accepting was worth it, in both directions.</p>
+
+    <h3>After the review</h3>
+    <p>Every finding was worked into a new board revision. The main board was laid out again from scratch inside the same outline, so the shell did not have to change. It passes the same automated checks as before, which this time I know to treat as the minimum, not the verdict.</p>
+
+    <h3>Ordering it</h3>
+    <p>Sending the files to a factory turned up a few more of the same kind of mistake.</p>
+    <ul>
+      <li><strong>Parts turned the wrong way.</strong> The placement file carried the design program's angles, not the factory's. In the factory's preview about ten parts sat rotated by 90 or 180 degrees, including a diode that would have kept the board from powering up. Each was corrected by hand in the preview.</li>
+      <li><strong>Too small to assemble.</strong> Two of the small boards were narrower than the factory's minimum for assembly. Nothing in the design process had checked that. They were ordered as snap-apart strips instead.</li>
+      <li><strong>Too thin to print.</strong> The tyres were narrower than the print service's minimum for flexible material, so the pair is printed as one piece and snipped apart.</li>
+      <li><strong>No sage green.</strong> The print service does not offer the colour, so the shell comes in white and I paint it myself.</li>
+    </ul>
 
     <h3>Where it's at</h3>
     <ul class="status">
-      <li><span class="dot done"></span><span>Industrial and mechanical design, drive firmware prototype and launch film: done.</span></li>
-      <li><span class="dot now"></span><span>Electronics in independent expert review (November 2026).</span></li>
-      <li><span class="dot next"></span><span>Board manufacturing, 3D printing and first power-up.</span></li>
+      <li><span class="dot done"></span><span>Industrial and mechanical design, drive firmware prototype and launch film.</span></li>
+      <li><span class="dot done"></span><span>Independent expert review of the electronics (November to December 2026).</span></li>
+      <li><span class="dot done"></span><span>Boards revised after the review.</span></li>
+      <li><span class="dot now"></span><span>Boards and printed shell ordered; waiting on the factory's file check (December 2026).</span></li>
+      <li><span class="dot next"></span><span>Assembly, painting the shell and first power-up.</span></li>
       <li><span class="dot next"></span><span>The companion software: AI conversation, interpreting and mini PC mode on the real hardware.</span></li>
     </ul>
 
     <h3>What's not here</h3>
     <p class="muted">This is a portfolio piece, not a kit. The design files, circuit schematics, board layouts and parts list are deliberately not published. Kusabi is an original design and character.</p>
+    <p class="figcap">Last updated: December 2026</p>
   </div>
 </section>
 
