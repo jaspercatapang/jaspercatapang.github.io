@@ -19,6 +19,10 @@
         "url": "/publications/metric-typology-gem-acl-2026.pdf"
       },
       {
+        "label": "Proceedings page",
+        "url": "https://aclanthology.org/2026.gem-main.78/"
+      },
+      {
         "label": "Poster",
         "url": "/posters/metric-typology-gem-acl-2026-poster.pdf"
       }
@@ -40,6 +44,10 @@
       {
         "label": "PDF",
         "url": "/publications/when-image-text-disagree-magmar-acl-2026.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://aclanthology.org/2026.magmar-main.3/"
       },
       {
         "label": "Code",
@@ -217,6 +225,10 @@
         "url": "/publications/asymmetrical-pluralism-normative-power-ai-asian-englishes.pdf"
       },
       {
+        "label": "Journal page",
+        "url": "https://doi.org/10.1080/13488678.2026.2685377"
+      },
+      {
         "label": "Data",
         "url": "https://doi.org/10.6084/m9.figshare.31354009"
       }
@@ -238,6 +250,10 @@
       {
         "label": "PDF",
         "url": "/publications/ethical-ai-framework-2026.pdf"
+      },
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.1007/s43681-026-01003-8"
       }
     ]
   },
@@ -258,6 +274,10 @@
       {
         "label": "PDF",
         "url": "/publications/language-migration-chatgpt-2025.pdf"
+      },
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.22452/jml.vol35no2.9"
       }
     ]
   },
@@ -278,6 +298,10 @@
       {
         "label": "PDF",
         "url": "/publications/covid-misinformation-twitter-jmir-2023.pdf"
+      },
+      {
+        "label": "Journal page",
+        "url": "https://formative.jmir.org/2023/1/e41134"
       }
     ]
   },
@@ -300,6 +324,10 @@
       {
         "label": "PDF",
         "url": "/publications/thesis-proposal-multimodal-harmful-children-acl-2026.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://aclanthology.org/2026.acl-srw.40/"
       }
     ]
   },
@@ -324,6 +352,10 @@
         "url": "/publications/explaining-bias-cav-nldb-2025.pdf"
       },
       {
+        "label": "Proceedings page",
+        "url": "https://doi.org/10.1007/978-3-031-97141-9_8"
+      },
+      {
         "label": "Code",
         "url": "https://github.com/jcatapang/bias-cavs"
       }
@@ -346,6 +378,10 @@
       {
         "label": "PDF",
         "url": "/publications/paclic-38-rerank-2024.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://aclanthology.org/2024.paclic-1.85"
       },
       {
         "label": "Code",
@@ -373,6 +409,10 @@
         "url": "/publications/emotes-3k-nlp4dh-2023.pdf"
       },
       {
+        "label": "Proceedings page",
+        "url": "https://aclanthology.org/2023.nlp4dh-1.1"
+      },
+      {
         "label": "Code",
         "url": "https://huggingface.co/collections/NLPinas/emotes-3k"
       }
@@ -397,6 +437,10 @@
         "url": "/publications/diabetic-retinopathy-mipr-2023.pdf"
       },
       {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/10254404"
+      },
+      {
         "label": "Code",
         "url": "https://github.com/jcatapang/AffiDAVIT"
       }
@@ -419,6 +463,10 @@
       {
         "label": "PDF",
         "url": "/publications/text-to-sql-comparative-study-icaiic-2023.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/10067134"
       }
     ]
   },
@@ -439,6 +487,10 @@
       {
         "label": "PDF",
         "url": "/publications/parallel-corpus-filipino-text-to-sql-2023.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/10066976"
       }
     ]
   },
@@ -459,6 +511,10 @@
       {
         "label": "PDF",
         "url": "/publications/heat-iscmi-2022.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/10068484"
       }
     ]
   },
@@ -479,6 +535,10 @@
       {
         "label": "PDF",
         "url": "/publications/speed-accuracy-sgd-iscmi-2022.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/10068476"
       }
     ]
   },
@@ -499,6 +559,10 @@
       {
         "label": "PDF",
         "url": "/publications/covid-misinformation-tweets-icaiic-2022.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/9722623"
       }
     ]
   },
@@ -519,6 +583,10 @@
       {
         "label": "PDF",
         "url": "/publications/topic-modeling-vaccine-facebook-icsc-2022.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/9736280"
       },
       {
         "label": "Code",
@@ -545,6 +613,10 @@
         "url": "/publications/floyd-warshall-dvrppd-ictc-2021.pdf"
       },
       {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/9621108"
+      },
+      {
         "label": "Code",
         "url": "https://colab.research.google.com/drive/1t9QDIdOj56NdllEwR2vHX45aQB4cWR8t"
       }
@@ -567,6 +639,10 @@
       {
         "label": "PDF",
         "url": "/publications/bilingual-chatbot-icaiic-2020.pdf"
+      },
+      {
+        "label": "Proceedings page",
+        "url": "https://ieeexplore.ieee.org/document/9065208"
       }
     ]
   },

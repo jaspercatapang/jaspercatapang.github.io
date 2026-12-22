@@ -58,7 +58,7 @@ export default class Site extends Component {
       go: l.to === undefined ? undefined : this.follow(l.to) })));
     this.first = { background: 'rgb(' + this.views[this.match(props.path)].bg + ')' };
     this.a = this.goal = this.match(props.path); this.b = 1; this.t = 0; this.dir = 1; this.mode = 'turn'; this.tilt = 0; this.tiltTo = 0;
-    this.state = { at: this.a, q: '', topic: 'All topics', kind: 'Published', open: '', xp: 0, mood: 'Calm', still: false, copied: '',
+    this.state = { at: this.a, q: '', topic: 'All topics', kind: 'Published', open: '', xp: 0, mood: 'Calm', still: false, copied: '', film: false,
       o: { th: -45 }, im: { pick: '', bars: false }, ga: { mode: 'gates', bad: { carbon: true }, sent: false }, am: { i: 0, step: '' }, mi: { i: 0, shown: false, checked: false }, co: { p: false, h: false, l: false, tune: false } };
     this.demo = (el) => { this.stopDemo(); if (el) this.startDemo(el); };
     // Prompts and answers as printed in the paper
@@ -148,7 +148,7 @@ export default class Site extends Component {
     const most = (list, key) => Math.max(...list.map((s) => s[key])), all = this.shapes.slice(0, this.base), angles = all.slice(0, 4), inside = all.slice(4);
     const band = Math.min(450, Math.max(210, this.w * 0.31)), open = Math.max(200, Math.min(window.innerHeight, 1600) - Math.max(190, 375 - this.w * 0.13) - 220);
     // One scale for the whole site, so nothing changes size when the cloud turns
-    this.k = Math.min(this.w * 0.86 / most(all, 'w'), band * 0.86 / (most(inside, 'up') + most(inside, 'down')), open * 0.94 / (most(angles, 'up') + most(angles, 'down')));
+    this.k = Math.min(this.w * 0.86 / most(all, 'w'), band * 0.86 / (most(inside, 'up') + most(inside, 'down')), open * 0.8 / (most(angles, 'up') + most(angles, 'down')));
     const set = this.state.at > 3 ? inside : angles;
     this.cy = top + gap * 0.49 + (most(set, 'up') - most(set, 'down')) / 2 * this.k;
     this.shapes.forEach((s) => { if (s) s.k = Math.min(this.k, this.w * 0.9 / s.w); });
@@ -700,6 +700,8 @@ export default class Site extends Component {
     }
     if (id === 'cv') vals.xp = this.data.xp.map((e, i) => ({ ...e, has: e.b.length > 0, open: xp === i && e.b.length > 0, label: xp === i ? 'Hide details' : 'Show details', toggle: () => this.setState({ xp: xp === i ? -1 : i }) }));
     if (id === 'kusabi') {
+      vals.film = this.state.film;
+      vals.playFilm = (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; e.preventDefault(); this.setState({ film: true }); };
       vals.moods = ['Calm', 'Happy', 'Curious', 'Surprised', 'Shy', 'Sleepy'].map((m) => ({ name: m, on: m === mood, pick: () => this.setState({ mood: m }) }));
       vals.look = (e) => { const b = this.faceEl.getBoundingClientRect(); this.gaze = { x: ((e.clientX - b.left) / b.width - 0.5) * 72, y: ((e.clientY - b.top) / b.height - 0.4) * 44 }; this.held = performance.now() + 1800; };
     }
@@ -794,7 +796,8 @@ export default class Site extends Component {
           <article className="row"><h3><a href="https://www.linkedin.com/posts/finopt-series-by-maya-ph-ugcPost-7086887981575278592-xmwf/">Introducing: FinOPT by Maya PH</a></h3><p>Maya Philippines, June 2023</p></article></div></section>
       </>)}
       {!!v.is.kusabi && (<>
-        <a href="https://www.youtube.com/watch?v=iRZ15wwUPLE" style={{ display: 'block', marginBottom: 'clamp(48px,5vw,80px)', textDecoration: 'none' }}><img src="/projects/kusabi/img/thumb_film.webp" alt="Kusabi on a desk at night, from the launch film" /><span style={{ display: 'inline-block', padding: '14px 0', textDecoration: 'underline 1px', textUnderlineOffset: '5px' }}>Watch the film on YouTube, 1 min 12 s</span></a>
+        {v.film ? (<div style={{ marginBottom: 'clamp(48px,5vw,80px)' }}><iframe src="https://www.youtube-nocookie.com/embed/iRZ15wwUPLE?autoplay=1&rel=0" title="Kusabi launch film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen style={{ display: 'block', width: '100%', aspectRatio: '16/9', border: 0 }}></iframe><a href="https://www.youtube.com/watch?v=iRZ15wwUPLE" style={{ display: 'inline-block', padding: '14px 0', textDecoration: 'underline 1px', textUnderlineOffset: '5px' }}>Watch the film on YouTube, 1 min 12 s</a></div>)
+        : (<a href="https://www.youtube.com/watch?v=iRZ15wwUPLE" onClick={v.playFilm} style={{ display: 'block', marginBottom: 'clamp(48px,5vw,80px)', textDecoration: 'none' }}><img src="/projects/kusabi/img/thumb_film.webp" alt="Kusabi on a desk at night, from the launch film" /><span style={{ display: 'inline-block', padding: '14px 0', textDecoration: 'underline 1px', textUnderlineOffset: '5px' }}>Watch the film on YouTube, 1 min 12 s</span></a>)}
         <section className="sec"><h2>Say hi</h2><div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 48px', alignItems: 'center' }}>
           <canvas ref={v.face} width={480} height={640} onPointerMove={v.look} aria-label="Kusabi’s face, live. It follows your cursor." style={{ flex: '0 1 300px', minWidth: '0', width: '300px', height: 'auto', aspectRatio: '3/4' }}></canvas>
           <div style={{ flex: '1 1 280px', minWidth: '0' }}><p className="big">Most desk robots are always performing. Kusabi is meant to be quiet company: slow blinks, small glances, a sleepy face at night.</p>
