@@ -4,9 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build-notes.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/compute-publication-reading-times.mjs && node scripts/extract-publication-abstracts.mjs && node scripts/build-notes.mjs",
-    "build": "vite build",
+    "prebuild": "node scripts/build-notes.mjs",
+    "build": "vite build && vite build --ssr src/entry-server.jsx && node scripts/prerender.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

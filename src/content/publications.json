@@ -1,0 +1,799 @@
+[
+  {
+    "title": "Position: Toward a Metric Typology for Language Model Evaluation",
+    "slug": "position-toward-a-metric-typology-for-language-model-evaluation",
+    "type": "Published",
+    "year": "2026",
+    "authors": "Catapang, J.K.",
+    "venue": "GEM @ ACL 2026, San Diego, CA, USA",
+    "topics": [
+      "LLMs",
+      "AI safety & evaluation"
+    ],
+    "word": "metrics",
+    "citation": "Catapang, J.K. (July 2026). Position: Toward a Metric Typology for Language Model Evaluation. Proceedings of the Fifth Workshop on Generation, Evaluation and Metrics (GEM). San Diego, California, USA. pp. 1015-1020. ACL.",
+    "plain": "Everyone agrees single leaderboard scores hide tradeoffs, but teams still talk past each other because metric designs are implicit. This ACL workshop paper proposes a small grammar for metrics (representation, distance, aggregation, and context) and shows how common scores (BLEU, BERTScore, nDCG, LLM-as-judge, calibration tests, agent benchmarks) are really different recipes in that grammar. It also stresses that metrics estimate fuzzy “constructs,” so picking a model should be multi-objective over those estimates, not argmax on one noisy number.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/metric-typology-gem-acl-2026.pdf"
+      },
+      {
+        "label": "Poster",
+        "url": "/posters/metric-typology-gem-acl-2026-poster.pdf"
+      }
+    ]
+  },
+  {
+    "title": "When Image and Text Disagree: Cross-Modal Evidence Conflict in Multimodal Retrieval-Augmented Generation",
+    "slug": "when-image-and-text-disagree-cross-modal-evidence-conflict-in-multimodal",
+    "type": "Published",
+    "year": "2026",
+    "authors": "Catapang, J.K.",
+    "venue": "MAGMaR @ ACL 2026, San Diego, CA, USA",
+    "topics": [
+      "LLMs",
+      "AI safety & evaluation"
+    ],
+    "featured": "disagree",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/when-image-text-disagree-magmar-acl-2026.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/jaspercatapang/cmc-bench"
+      },
+      {
+        "label": "Poster",
+        "url": "/posters/when-image-text-disagree-magmar-acl-2026-poster.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Simplified Before Automated: Social Media, Finish, and the Reception of Generative Images",
+    "slug": "simplified-before-automated-social-media-finish-and-the-reception-of",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "status": "Submitted",
+    "topics": [
+      "LLMs",
+      "AI ethics & governance",
+      "Computational sociolinguistics"
+    ],
+    "word": "finish",
+    "citation": "Catapang, J.K. (submitted). Simplified Before Automated: Social Media, Finish, and the Reception of Generative Images.",
+    "underReview": true,
+    "links": []
+  },
+  {
+    "title": "Conyo English",
+    "slug": "conyo-english",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S.",
+    "venue": "Journal of English and Applied Linguistics, DLSU",
+    "status": "In press",
+    "topics": [
+      "World Englishes",
+      "Computational sociolinguistics"
+    ],
+    "featured": "conyo",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/conyo-english.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Orthogonality Is Not Disentanglement: Read Concepts with Filters, Not Patterns",
+    "slug": "orthogonality-is-not-disentanglement-read-concepts-with-filters-not",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "status": "Submitted",
+    "topics": [
+      "LLMs",
+      "Interpretability",
+      "AI safety & evaluation"
+    ],
+    "featured": "tangled",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/orthogonality-is-not-disentanglement.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/jcatapang/car-orthogonality"
+      }
+    ]
+  },
+  {
+    "title": "A Speech Act Typology of LLM Agent Failures in Enterprise Deployment",
+    "slug": "a-speech-act-typology-of-llm-agent-failures-in-enterprise-deployment",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K., Nguyen, K.N., Benyous, K.B., Abrol, R., Cooray, R.",
+    "venue": "EACL 2027 Industry Track",
+    "status": "Accepted",
+    "topics": [
+      "LLMs",
+      "AI safety & evaluation"
+    ],
+    "word": "failure",
+    "citation": "Catapang, J.K., Nguyen, K.N., Benyous, K.B., Abrol, R., Cooray, R. (accepted). A Speech Act Typology of LLM Agent Failures in Enterprise Deployment. EACL 2027 Industry Track.",
+    "plain": "An AI agent can understand every word, call the right tool, and still get you wrong. It might not take “sure, go ahead” as a yes, or pull up “this month’s report” without checking which month you mean. This paper studies real failures from an agent that handles accounting tasks in English and Japanese. Using speech act theory, the idea that we do things with words, it sorts them by which part of the conversation broke down, so teams can see where a problem starts and where to fix it.",
+    "links": []
+  },
+  {
+    "title": "Finkish Machines",
+    "slug": "finkish-machines",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "status": "Submitted",
+    "topics": [
+      "AI ethics & governance"
+    ],
+    "word": "finkish",
+    "citation": "Catapang, J.K. (submitted). Finkish Machines.",
+    "underReview": true,
+    "links": []
+  },
+  {
+    "title": "Self-Exercise Without Self-Government: Thinking for Yourself When Better Judgment Is No Longer Scarce",
+    "slug": "self-exercise-without-self-government-thinking-for-yourself-when-better",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "status": "Submitted",
+    "topics": [
+      "AI ethics & governance"
+    ],
+    "word": "thinking",
+    "citation": "Catapang, J.K. (submitted). Self-Exercise Without Self-Government: Thinking for Yourself When Better Judgment Is No Longer Scarce.",
+    "underReview": true,
+    "links": []
+  },
+  {
+    "title": "Overruling the Editor: Large Language Model Proofreading and the Authority of Published Asian Englishes",
+    "slug": "overruling-the-editor-large-language-model-proofreading-and-the",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "status": "Submitted",
+    "topics": [
+      "LLMs",
+      "AI ethics & governance",
+      "World Englishes"
+    ],
+    "word": "editor",
+    "citation": "Catapang, J.K. (submitted). Overruling the Editor: Large Language Model Proofreading and the Authority of Published Asian Englishes.",
+    "underReview": true,
+    "links": []
+  },
+  {
+    "title": "Instrument, Object, Agent: Large Language Models and the Description of Variation and Change in World Englishes",
+    "slug": "instrument-object-agent-large-language-models-and-the-description-of",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "status": "Submitted",
+    "topics": [
+      "LLMs",
+      "World Englishes",
+      "Computational sociolinguistics"
+    ],
+    "word": "agent",
+    "citation": "Catapang, J.K. (submitted). Instrument, Object, Agent: Large Language Models and the Description of Variation and Change in World Englishes.",
+    "plain": "Large language models now play three roles in the study of World Englishes: tools that describe and annotate data, objects whose own output is a kind of English, and agents that help set norms. Testing four models of one family against Peter Collins’s corpus findings, the models mostly repeated the literature’s summaries, made errors that leaned toward familiar stereotypes, and wrote local news with local vocabulary but not local grammar. The paper names this pattern algorithmic exonormativity and closes with a reporting checklist for researchers.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/instrument-object-agent-world-englishes.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Asymmetrical Pluralism and the Normative Power of Artificial Intelligence in Asian Englishes",
+    "slug": "asymmetrical-pluralism-and-the-normative-power-of-artificial",
+    "type": "Published",
+    "year": "2026",
+    "authors": "Catapang, J.K.",
+    "venue": "Asian Englishes",
+    "topics": [
+      "LLMs",
+      "AI ethics & governance",
+      "World Englishes"
+    ],
+    "featured": "ornot",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/asymmetrical-pluralism-normative-power-ai-asian-englishes.pdf"
+      },
+      {
+        "label": "Data",
+        "url": "https://doi.org/10.6084/m9.figshare.31354009"
+      }
+    ]
+  },
+  {
+    "title": "Building the Ethical AI Framework of the Future: From Philosophy to Practice",
+    "slug": "building-the-ethical-ai-framework-of-the-future-from-philosophy-to",
+    "type": "Published",
+    "year": "2026",
+    "authors": "Catapang, J.K.",
+    "venue": "AI and Ethics",
+    "topics": [
+      "AI ethics & governance",
+      "AI safety & evaluation"
+    ],
+    "featured": "gates",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/ethical-ai-framework-2026.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Language, Migration, and ChatGPT",
+    "slug": "language-migration-and-chatgpt",
+    "type": "Published",
+    "year": "2025",
+    "authors": "Catapang, J.K., Borlongan, A.M., & Go, M.A.C.",
+    "venue": "Journal of Modern Languages",
+    "topics": [
+      "LLMs",
+      "Migration linguistics",
+      "Computational sociolinguistics"
+    ],
+    "featured": "migrate",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/language-migration-chatgpt-2025.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Interdisciplinary Approach to Identify and Characterize COVID-19 Misinformation on Twitter: Mixed Methods Study",
+    "slug": "interdisciplinary-approach-to-identify-and-characterize-covid-19",
+    "type": "Published",
+    "year": "2023",
+    "authors": "Isip-Tan, I.T., Cleofas, J.V., Solano, G.A., Pillejera, J.G.A., Catapang, J.K.",
+    "venue": "JMIR Formative Research",
+    "topics": [
+      "Computational sociolinguistics"
+    ],
+    "word": "rumor",
+    "citation": "Isip-Tan, I.T., Cleofas, J.V., Solano, G.A., Pillejera, J.G.A., Catapang, J.K. (2023). Interdisciplinary Approach to Identify and Characterize COVID-19 Misinformation on Twitter: Mixed Methods Study. JMIR Formative Research, 7, e41134. DOI: 10.2196/41134",
+    "plain": "Spotting COVID misinformation on Twitter is hard: computers scale but miss cultural nuance, while humans read deeply but cannot scan huge feeds. This mixed-methods study mined geotagged Philippine tweets from early 2020, used topic models and clinician-informed keywords to build smaller labeled sets, then tried NLP to scale those labels. They cataloged rumor formats (misleading framing, satire taken seriously, conspiracy, etc.) and tactics like humor or fearmongering, and showed that off-the-shelf NLP mislabeled many Filipino or mixed-language tweets, so local expertise stayed essential.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/covid-misinformation-twitter-jmir-2023.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Thesis Proposal: An Explainable Multimodal Framework for Detecting Harmful Content in Code-Switched Children's Media",
+    "slug": "thesis-proposal-an-explainable-multimodal-framework-for-detecting",
+    "type": "Published",
+    "year": "2026",
+    "authors": "Guillermo, J.I.A., Catapang, J.K., & Oco, N.",
+    "venue": "ACL 2026 (SRW), San Diego, CA, USA",
+    "topics": [
+      "AI safety & evaluation",
+      "Interpretability",
+      "Computational sociolinguistics"
+    ],
+    "word": "kids",
+    "citation": "Guillermo, J.I.A., Catapang, J.K., & Oco, N. (July 2026). Thesis Proposal: An Explainable Multimodal Framework for Detecting Harmful Content in Code-Switched Children's Media. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop). San Diego, California, USA. pp. 450-462. ACL. aclanthology.org/2026.acl-srw.40",
+    "plain": "YouTube moderation often relies on English text only, struggles with code-switched kids’ content, and gives black-box scores. This ACL thesis proposal sketches a hybrid system: a fast multimodal classifier (video/audio/text) plus a large-language-model explainer that turns internal cues, like which words or image regions mattered, into short human-readable reasons. The plan centers an English-Filipino code-switched case study and a responsibly shared dataset (redacted media, agreements) to make child-safety tooling more transparent and equitable.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/thesis-proposal-multimodal-harmful-children-acl-2026.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Explaining Bias in Internal Representations of Large Language Models via Concept Activation Vectors",
+    "slug": "explaining-bias-in-internal-representations-of-large-language-models-via",
+    "type": "Published",
+    "year": "2025",
+    "authors": "Catapang, J.K.",
+    "venue": "NLDB 2025, Kanazawa, Japan",
+    "topics": [
+      "LLMs",
+      "Interpretability",
+      "AI safety & evaluation"
+    ],
+    "word": "bias",
+    "citation": "Catapang, J.K. (July 2025). Explaining Bias in Internal Representations of Large Language Models via Concept Activation Vectors. In: Ichise, R. (eds) Natural Language Processing and Information Systems. NLDB 2025. LNCS, vol 15836. Springer, Cham. DOI: 10.1007/978-3-031-97141-9_8",
+    "plain": "Large language models can sound biased even when the surface answer looks fine, because bias lives in internal activations, not only in the final string. The paper extends “concept activation vectors” into Bias-CAVs: linear probes trained on inner states from models like LLaMA, Mistral, Phi, and Gemma to separate stereotypical vs. neutral directions. Layer-by-layer plots show where gender, race, profession, or politics signals appear or get amplified, which is useful both for analysis and for more targeted debiasing.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/explaining-bias-cav-nldb-2025.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/jcatapang/bias-cavs"
+      }
+    ]
+  },
+  {
+    "title": "Can we repurpose multiple-choice question-answering models to rerank retrieved documents?",
+    "slug": "can-we-repurpose-multiple-choice-question-answering-models-to-rerank",
+    "type": "Published",
+    "year": "2024",
+    "authors": "Catapang, J.K.",
+    "venue": "PACLIC 38, Tokyo, Japan",
+    "topics": [
+      "LLMs"
+    ],
+    "word": "rerank",
+    "citation": "Catapang, J.K. (December 2024). Can we repurpose multiple-choice question-answering models to rerank retrieved documents? 38th Pacific Asia Conference on Language, Information and Computation. Tokyo, Japan. ACL. aclanthology.org/2024.paclic-1.85",
+    "plain": "Search and RAG pipelines need a second stage that sorts retrieved passages by relevance. The author asks whether a multiple-choice QA model, already trained to pick the best of four options, can be repurposed as that ranker. Building a prototype called R*, they draw on the math linking MCQA scoring to cross-encoder relevance and report accuracy gains while keeping the stack relatively lightweight.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/paclic-38-rerank-2024.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://huggingface.co/jaspercatapang/R-star"
+      }
+    ]
+  },
+  {
+    "title": "Emotion-based Morality in Tagalog and English Scenarios (EMoTES-3K): A Parallel Corpus for Explaining (Im)morality of Actions",
+    "slug": "emotion-based-morality-in-tagalog-and-english-scenarios-emotes-3k-a",
+    "type": "Published",
+    "year": "2023",
+    "authors": "Catapang, J.K., & Visperas, M.",
+    "venue": "NLP4DH / IWCLUL 2023, Tokyo, Japan",
+    "topics": [
+      "AI ethics & governance",
+      "Computational sociolinguistics"
+    ],
+    "word": "moral",
+    "citation": "Catapang, J.K., & Visperas, M. (December 2023). Emotion-based Morality in Tagalog and English Scenarios (EMoTES-3K): A Parallel Corpus for Explaining (Im)morality of Actions. Joint 3rd International Conference on Natural Language Processing for Digital Humanities and 8th International Workshop on Computational Linguistics for Uralic Languages. Tokyo, Japan. pp. 1-6. ACL. aclanthology.org/2023.nlp4dh-1.1",
+    "plain": "AI that discusses right and wrong needs training data beyond English-only benchmarks. The authors released EMoTES-3K: thousands of parallel Tagalog and English mini-scenarios about moral actions, with labels and explanations. Fine-tuned models can classify those judgments fairly well and even generate explanations, though they still stumble when an action is morally mixed. The work sets a baseline for “commonsense morality” research in Filipino and related languages.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/emotes-3k-nlp4dh-2023.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://huggingface.co/collections/NLPinas/emotes-3k"
+      }
+    ]
+  },
+  {
+    "title": "Improving detection of diabetic retinopathy in low-resolution images via latent diffusion",
+    "slug": "improving-detection-of-diabetic-retinopathy-in-low-resolution-images-via",
+    "type": "Published",
+    "year": "2023",
+    "authors": "Catapang, J.K., Santiago, D.E., & Isip-Tan, I.T.",
+    "venue": "IEEE MIPR 2023, Singapore",
+    "topics": [
+      "Applied ML & NLP"
+    ],
+    "word": "retina",
+    "citation": "Catapang, J.K., Santiago, D.E., & Isip-Tan, I.T. (September 2023). Improving detection of diabetic retinopathy in low-resolution images via latent diffusion. 2023 IEEE 6th International Conference on Multimedia Information Processing and Retrieval. Singapore, pp. 53-58. DOI: 10.1109/MIPR59079.2023.00024",
+    "plain": "Diabetic eye disease can blind adults if caught late, yet the Philippines lacks a cheap national screening program, and clinic photos are often low-resolution. The paper proposes AffiDAVIT: augment fuzzy fundus images with a diffusion model, run a vision transformer for diagnosis, highlight where the model looks (heat maps), and use fuzzy logic when the model says “no disease” to reduce dangerous false negatives. On their benchmark it beat prior models and is framed as a more realistic path for underserved areas.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/diabetic-retinopathy-mipr-2023.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/jcatapang/AffiDAVIT"
+      }
+    ]
+  },
+  {
+    "title": "On Modern Text-to-SQL Semantic Parsing Methodologies for Natural Language Interface to Databases: A Comparative Study",
+    "slug": "on-modern-text-to-sql-semantic-parsing-methodologies-for-natural",
+    "type": "Published",
+    "year": "2023",
+    "authors": "Visperas, M., Adoptante, A.J., Borjal, C.J., Abia, M.T., Catapang, J.K., Peramo, E.",
+    "venue": "ICAIIC 2023, Bali, Indonesia",
+    "topics": [
+      "Applied ML & NLP"
+    ],
+    "word": "queries",
+    "citation": "Visperas, M., Adoptante, A.J., Borjal, C.J., Abia, M.T., Catapang, J.K., Peramo, E. (February 2023). On Modern Text-to-SQL Semantic Parsing Methodologies for Natural Language Interface to Databases: A Comparative Study. 2023 International Conference on Artificial Intelligence in Information and Communication. Bali, Indonesia. pp. 390-396. DOI: 10.1109/ICAIIC57133.2023.10067134",
+    "plain": "Natural-language-to-database-query research moves fast; this paper is a structured survey plus benchmark comparison. It explains how papers were selected, walks through each methodological family end-to-end, and scores models on a common dataset while also comparing design choices like pretrained encoders and intermediate representations. The takeaway is that recent gains mostly came from better encoders under a shared encoder-decoder template, while decoders and representation choices remain open design space.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/text-to-sql-comparative-study-icaiic-2023.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Parallel Corpus Curation for Filipino Text-to-SQL Semantic Parsing",
+    "slug": "parallel-corpus-curation-for-filipino-text-to-sql-semantic-parsing",
+    "type": "Published",
+    "year": "2023",
+    "authors": "Borjal, C.J., Visperas, M., Adoptante, A.J., Abia, M.T., Catapang, J.K., Peramo, E.",
+    "venue": "ICAIIC 2023, Bali, Indonesia",
+    "topics": [
+      "Applied ML & NLP"
+    ],
+    "word": "parallel",
+    "citation": "Borjal, C.J., Visperas, M., Adoptante, A.J., Abia, M.T., Catapang, J.K., Peramo, E. (February 2023). Parallel Corpus Curation for Filipino Text-to-SQL Semantic Parsing. 2023 International Conference on Artificial Intelligence in Information and Communication. Bali, Indonesia. pp. 163-169. IEEE. DOI: 10.1109/ICAIIC57133.2023.10066976",
+    "plain": "Text-to-SQL lets non-experts query databases in natural language, but almost all public training data is English, and Filipino queries often code-switch. The team released iTanong: over sixteen thousand hand-checked Filipino question/SQL pairs from two universities, with POS tagging to study query shapes. A GPT-3 sanity test on a subset reached high execution and exact-match accuracy, suggesting the corpus is usable for real Filipino semantic parsing research.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/parallel-corpus-filipino-text-to-sql-2023.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Hadamard Estimated Attention Transformer (HEAT): Fast Approximation of Dot Product Self-attention for Transformers Using Low-Rank Projection of Hadamard Product",
+    "slug": "hadamard-estimated-attention-transformer-heat-fast-approximation-of-dot",
+    "type": "Published",
+    "year": "2022",
+    "authors": "Catapang, J.K.",
+    "venue": "IEEE ISCMI 2022, Toronto, Canada",
+    "topics": [
+      "LLMs"
+    ],
+    "word": "heat",
+    "citation": "Catapang, J.K. (November 2022). Hadamard Estimated Attention Transformer (HEAT): Fast Approximation of Dot Product Self-attention for Transformers Using Low-Rank Projection of Hadamard Product. 2022 International Conference on Soft Computing & Machine Intelligence. Toronto, Canada. pp. 203-206. IEEE. DOI: 10.1109/ISCMI56532.2022.10068484",
+    "plain": "Transformers, the architecture behind most modern language models, spend a lot of time comparing every token to every other token. HEAT replaces that expensive attention step with a cheaper approximation built from a low-rank Hadamard projection while trying to preserve accuracy. Experiments report faster training and inference than standard attention and competitive or better results versus other fast-attention variants on translation and classification tasks.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/heat-iscmi-2022.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Optimizing Speed and Accuracy Trade-off in Machine Learning Models via Stochastic Gradient Descent Approximation",
+    "slug": "optimizing-speed-and-accuracy-trade-off-in-machine-learning-models-via",
+    "type": "Published",
+    "year": "2022",
+    "authors": "Catapang, J.K.",
+    "venue": "IEEE ISCMI 2022, Toronto, Canada",
+    "topics": [
+      "Applied ML & NLP"
+    ],
+    "word": "speed",
+    "citation": "Catapang, J.K. (November 2022). Optimizing Speed and Accuracy Trade-off in Machine Learning Models via Stochastic Gradient Descent Approximation. 2022 International Conference on Soft Computing & Machine Intelligence. Toronto, Canada. pp. 124-128. IEEE. DOI: 10.1109/ISCMI56532.2022.10068476",
+    "plain": "Stochastic gradient descent (SGD) is the workhorse for training neural nets but can be slow and noisy. This paper replaces the raw gradient step inside SGD with a smoother numerical approximation based on a fourth-order Runge-Kutta-Nyström ODE solver, creating “ASTRA” variants for gradient boosting and MLPs. The claim is faster convergence and lower variance without hurting final accuracy, meaning a better tradeoff between speed and stability on standard models.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/speed-accuracy-sgd-iscmi-2022.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Identification and Analysis of COVID-19-related Misinformation Tweets via Kullback-Leibler Divergence for Informativeness and Phraseness and Biterm Topic Modeling",
+    "slug": "identification-and-analysis-of-covid-19-related-misinformation-tweets",
+    "type": "Published",
+    "year": "2022",
+    "authors": "Clamor, T.D.S., Solano, G.A., Oco, N., Catapang, J.K., Cleofas, J.V., & Isip-Tan, I.T.",
+    "venue": "ICAIIC 2022, Jeju, South Korea",
+    "topics": [
+      "Computational sociolinguistics"
+    ],
+    "word": "tweets",
+    "citation": "Clamor, T.D.S., Solano, G.A., Oco, N., Catapang, J.K., Cleofas, J.V., & Isip-Tan, I.T. (February 2022). Identification and Analysis of COVID-19-related Misinformation Tweets via Kullback-Leibler Divergence for Informativeness and Phraseness and Biterm Topic Modeling. 2022 International Conference on Artificial Intelligence in Information and Communication. Jeju, South Korea. pp. 451-456. IEEE. DOI: 10.1109/ICAIIC54071.2022.9722623",
+    "plain": "During COVID-19, Filipinos turned to Twitter for news, which also spread rumors. The authors automatically pulled tweets that looked like misinformation using statistical scores (how informative vs. how “phrase-like” they were) and topic models on thousands of posts. Roughly three in four flagged tweets were actually misinformation by their test; clustering surfaced everyday themes (jokes, venting about government, prevention tips, and sharing awareness), not only blunt false claims.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/covid-misinformation-tweets-icaiic-2022.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Topic Modeling, Clade-assisted Sentiment Analysis, and Vaccine Brand Reputation Analysis of COVID-19 Vaccine-related Facebook Comments in the Philippines",
+    "slug": "topic-modeling-clade-assisted-sentiment-analysis-and-vaccine-brand",
+    "type": "Published",
+    "year": "2022",
+    "authors": "Catapang, J.K., & Cleofas, J.V.",
+    "venue": "IEEE ICSC 2022, Laguna Hills, CA, USA",
+    "topics": [
+      "Computational sociolinguistics"
+    ],
+    "word": "vaccine",
+    "citation": "Catapang, J.K., & Cleofas, J.V. (January 2022). Topic Modeling, Clade-assisted Sentiment Analysis, and Vaccine Brand Reputation Analysis of COVID-19 Vaccine-related Facebook Comments in the Philippines. 2022 IEEE International Conference on Semantic Computing. Laguna Hills, California, USA. pp. 123-130. IEEE. DOI: 10.1109/ICSC52841.2022.00026",
+    "plain": "Filipino Facebook chatter reflected vaccine anxiety during COVID; policymakers need to see topics and tone, not raw comment firehoses. The pipeline uses multilingual BERT for topics, several sentiment models with clustering, and embedding similarity to compare how vaccine brands look online. Findings: many threads skew negative; negativity spikes when the health department posts about other countries; heavy “laugh” reactions on serious posts suggest people are reacting to the poster, not the medical content. That hints that misinformation dynamics can emerge without a single false headline.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/topic-modeling-vaccine-facebook-icsc-2022.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/jcatapang/COVID-19-VERTEBRATE"
+      }
+    ]
+  },
+  {
+    "title": "A Floyd-Warshall-based Reoptimization of Q Matrix on the Single DVRPPD with On-demand Cancellations",
+    "slug": "a-floyd-warshall-based-reoptimization-of-q-matrix-on-the-single-dvrppd",
+    "type": "Published",
+    "year": "2021",
+    "authors": "Catapang, J.K., & Solano, G.A.",
+    "venue": "ICTC 2021, Jeju, South Korea",
+    "topics": [
+      "Applied ML & NLP"
+    ],
+    "word": "reroute",
+    "citation": "Catapang, J.K., & Solano, G.A. (October 2021). A Floyd-Warshall-based Reoptimization of Q Matrix on the Single DVRPPD with On-demand Cancellations. 2021 International Conference on Information and Communication Technology Convergence. Jeju, South Korea. pp. 172-177. IEEE. DOI: 10.1109/ICTC52510.2021.9621108",
+    "plain": "Delivery routing gets harder when customers cancel mid-route; retraining a reinforcement-learning policy from scratch each time is slow. The authors introduce FLURRY, which precomputes all-pairs shortest paths between stops (classic Floyd-Warshall) in a lookup table, then patches only the affected entries in the Q-learning value matrix when a cancellation happens. On their dynamic pickup-delivery benchmark this reuse is several times faster than full retraining. In a follow-up, sometimes even skipping initial Q-learning still worked when paired with FLURRY.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/floyd-warshall-dvrppd-ictc-2021.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://colab.research.google.com/drive/1t9QDIdOj56NdllEwR2vHX45aQB4cWR8t"
+      }
+    ]
+  },
+  {
+    "title": "A Bilingual Chatbot Using Support Vector Classifier on an Automatic Corpus Engine Dataset",
+    "slug": "a-bilingual-chatbot-using-support-vector-classifier-on-an-automatic",
+    "type": "Published",
+    "year": "2020",
+    "authors": "Catapang, J.K., Solano, G.A., & Oco, N.",
+    "venue": "ICAIIC 2020, Fukuoka, Japan",
+    "topics": [
+      "Applied ML & NLP"
+    ],
+    "word": "chatbot",
+    "citation": "Catapang, J.K., Solano, G.A., & Oco, N. (February 2020). A Bilingual Chatbot Using Support Vector Classifier on an Automatic Corpus Engine Dataset. 2020 International Conference on Artificial Intelligence in Information and Communication. Fukuoka, Japan. pp. 187-192. IEEE. DOI: 10.1109/ICAIIC48513.2020.9065208",
+    "plain": "Many Philippine call centers serve bilingual customers in Filipino, English, and mixed “Taglish,” but human-staffed chat is expensive to supervise. This paper builds a retail chatbot that can follow conversations in those languages. It learns from a dataset produced by an automatic bilingual corpus tool, then uses a support-vector classifier to detect what the customer wants and a simple hash-based check for slot-style details like product names.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/bilingual-chatbot-icaiic-2020.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Current Issues in Ethics in the Integration of AI in Healthcare",
+    "slug": "current-issues-in-ethics-in-the-integration-of-ai-in-healthcare",
+    "type": "Talk",
+    "year": "2026",
+    "venue": "Metro Manila Health Research and Development Consortium, August 21, 2026",
+    "word": "health",
+    "plain": "Two hospital stories open this talk. AI that reads chest X-rays for tuberculosis has helped screen over 20,000 people in Tondo, Manila. A sepsis alert used widely in US hospitals missed most real cases. The talk argues that the difference wasn’t the algorithm but whether anyone checked it locally before it reached patients. It then walks through consent, privacy, bias, disclosure, and long-term monitoring under Philippine and WHO guidance, and ends with a checklist for researchers and ethics committees.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/current-issues-health-ai-ethics-2026.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Ethics fatigue of the modern Sisyphus in the age of AI",
+    "slug": "ethics-fatigue-of-the-modern-sisyphus-in-the-age-of-ai",
+    "type": "Talk",
+    "year": "2026",
+    "venue": "Association of Filipino Students in Japan, April 12, 2026",
+    "word": "fatigue",
+    "plain": "Sisyphus pushed a boulder uphill forever. The talk casts the AI ethicist inside a tech company in his place: the boulder is ethics, and the hill is profit, speed, and scale. Principles get published, controls get skipped, and each new model sends the boulder back down. The way out it proposes is to build ethics into the pipeline, with checks that can block a release, environmental budgets, regulation with real consequences, and people pushing together.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/ethics-fatigue-dunong-afsj-2026.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Transformers for Natural Language Processing",
+    "slug": "transformers-for-natural-language-processing",
+    "type": "Talk",
+    "year": "2026",
+    "venue": "Tokyo University of Foreign Studies, Japan, February 9-11, 2026",
+    "word": "tokens",
+    "links": []
+  },
+  {
+    "title": "Do the Models Hear Us? Artificial Intelligence and the (In)visibility of Migrant Voices and Languages",
+    "slug": "do-the-models-hear-us-artificial-intelligence-and-the-in-visibility-of",
+    "type": "Talk",
+    "year": "2025",
+    "venue": "2nd International Conference on Migration Linguistics. University of Santo Tomas, Philippines, December 5, 2025",
+    "word": "voices",
+    "plain": "AI now sits between migrants and the institutions they depend on, but it expects a standard, idealized speaker. Migrants mix languages, switch between them, and change how they speak over time, and AI systems often misread that. The talk argues this is a question of language rights, not just model accuracy: being misheard by a machine can mean being shut out. It calls for testing AI in realistic migrant situations and shows a demo of a tool, Bridgr.AI, built for that.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/do-the-models-hear-us-2025.pdf"
+      }
+    ]
+  },
+  {
+    "title": "LLM Theory to Practice Series",
+    "slug": "llm-theory-to-practice-series",
+    "type": "Talk",
+    "year": "2025",
+    "venue": "Tokyo University of Foreign Studies, Japan, August 20, 2025",
+    "word": "practice",
+    "plain": "Two hands-on lessons on making language models useful. The first covers retrieval-augmented generation, where a model looks things up in your documents and cites them instead of answering from memory. It goes from the simplest setup to better search, safety checks, and ways to measure quality. The second covers fine-tuning BERT, a smaller language model, to sort text into categories, with plain advice on uneven data, leaks between training and test sets, and why one score never tells the whole story.",
+    "links": [
+      {
+        "label": "Slides 1",
+        "url": "/lectures/llm-theory-practice-1-rag-2025.pdf"
+      },
+      {
+        "label": "Slides 2",
+        "url": "/lectures/llm-theory-practice-2-bert-2025.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Interpretability on how large language models process information",
+    "slug": "interpretability-on-how-large-language-models-process-information",
+    "type": "Talk",
+    "year": "2025",
+    "venue": "De La Salle University, Philippines, July 14, 2025",
+    "word": "inside",
+    "plain": "How do you work out what a language model is doing? This lecture climbs five levels, from “autocomplete on steroids” to open research questions. It starts with what you can learn from a model’s answers, moves inside to attention and activations, then to tracing which parts cause a behavior. Its closing message is a caution: these tools give glimpses, most detailed work so far is on small models, and a neat explanation can be an illusion of insight.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/interpretability-llm-processing-2025.pdf"
+      }
+    ]
+  },
+  {
+    "title": "How does a machine know the matters of the heart? A lecture on emotion-based AI morality",
+    "slug": "how-does-a-machine-know-the-matters-of-the-heart-a-lecture-on-emotion",
+    "type": "Talk",
+    "year": "2024",
+    "venue": "De La Salle University, Philippines, June 6, 2024",
+    "word": "heart",
+    "plain": "People often judge right and wrong by how something makes them feel, not only by rules or consequences. This lecture introduces that idea, called emotion-based or commonsense morality, and asks how a machine could learn it. It compares two routes: learning from many specific examples, or starting from set principles. It also looks at the challenge of modeling Filipino morality and introduces EMoTES-3K, a dataset of moral scenarios in Tagalog and English.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/matters-of-the-heart-2024.pdf"
+      }
+    ]
+  },
+  {
+    "title": "From generic to genius: Finetuning LLMs to enhance AI performance and reliability",
+    "slug": "from-generic-to-genius-finetuning-llms-to-enhance-ai-performance-and",
+    "type": "Talk",
+    "year": "2024",
+    "venue": "De La Salle University, Philippines, May 30, 2024",
+    "word": "genius",
+    "plain": "An introduction to adapting large AI models to your own needs. It lines up the options from easiest to hardest: writing better prompts, letting the model look things up, adjusting a small part of it, adjusting all of it, or training from scratch. The worked example is GodziLLa-2, a model built at Maya Philippines by merging five specially trained add-ons into Meta’s Llama 2. It placed second on the Open LLM Leaderboard in November 2023.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/generic-to-genius-2024.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Text is superficial: Commonsense as dark matter of language",
+    "slug": "text-is-superficial-commonsense-as-dark-matter-of-language",
+    "type": "Talk",
+    "year": "2023",
+    "venue": "University of the Philippines Manila, May 4, 2023",
+    "word": "unsaid",
+    "plain": "Only about 5% of the universe is ordinary matter; the rest is dark. This talk says language is similar: the text is the small visible part, and common sense about how the world works is everything underneath. Models that learn only from text make silly mistakes, and feeding them more text won’t fix that forever. The talk argues for smaller, more sustainable AI that is taught norms and values and combines learning from examples with explicit reasoning.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/text-is-superficial-2023.pdf"
+      }
+    ]
+  },
+  {
+    "title": "COVID-19 Guidelines in the Philippines, Singapore, the United Kingdom, and the United States: A Comparative Mixed Method Study",
+    "slug": "covid-19-guidelines-in-the-philippines-singapore-the-united-kingdom-and",
+    "type": "Talk",
+    "year": "2021",
+    "venue": "Tokyo University of Foreign Studies, Singapore Association for Applied Linguistics, and Oxford Languages, November 22, 2021",
+    "word": "rules",
+    "plain": "Clear health advice can be a matter of life and death. This study compares official COVID-19 guidelines from four countries on symptoms, testing, quarantine, and vaccination. It looks at how they are laid out, how persuasive they are, their tone, and which languages they come in. Words like “you” draw readers in, while “patients” or “people” can keep the danger at a distance. The US and the Philippines offered the most languages. Overall, the guidelines were judged up to standard.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/covid-19-guidelines-2021.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Natural Language Processing 101: From Characters to Meaning",
+    "slug": "natural-language-processing-101-from-characters-to-meaning",
+    "type": "Talk",
+    "year": "2021",
+    "venue": "NLPinas, University of the Philippines Diliman, and Philippine-California Advanced Research Institutes, August 19, 2021",
+    "word": "meaning",
+    "plain": "A beginner’s introduction to how computers work with human language. It starts from a simple idea: meaning gets lost each time a thought becomes words, speech, text, or a translation. Natural language processing helps computers do useful things with language, and the talk adds a second goal, which is to lose as little meaning as possible along the way. It covers everyday uses such as translation and chatbots, and why the field matters for preserving Philippine languages.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/lectures/nlp-101-characters-to-meaning-2021.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Artificial intelligence for natural language processing",
+    "slug": "artificial-intelligence-for-natural-language-processing",
+    "type": "Talk",
+    "year": "2020",
+    "venue": "University of the Philippines Manila, March 6, 2020",
+    "word": "NLP",
+    "links": []
+  },
+  {
+    "title": "Stance and Register Variation in Philippine English Journalism: Quantitative Evidence from Media Coverage of a National Controversy",
+    "slug": "stance-and-register-variation-in-philippine-english-journalism",
+    "type": "Talk",
+    "year": "2026",
+    "venue": "56th JAFAE National Conference, Hiroshima, January 2026",
+    "word": "stance",
+    "plain": "How did Philippine news outlets word the same scandal? This study analyzed 408 English-language articles on the 2025 flood-control controversy. Some outlets leaned on emotive words like “resign” and “corruption,” while others preferred procedural ones like “audit issue” and “step down”. They also differed in how many kinds of people they quoted. The tone was negative across all outlets. The study reads this range as evidence that Philippine English is a mature variety with styles of its own.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/presentations/stance-reg-var-phe-journ-2026.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Explaining Lexical Innovations of Southeast Asian Englishes in Social Media: A Framework-Driven Survey",
+    "slug": "explaining-lexical-innovations-of-southeast-asian-englishes-in-social",
+    "type": "Talk",
+    "year": "2025",
+    "venue": "55th JAFAE National Conference, Chiba, June 2025",
+    "word": "lexical",
+    "plain": "Words like “gigil,” “kilig,” “lah,” and “alamak” have made it into the Oxford English Dictionary. This pilot study followed all four through about 7,000 popular tweets from before, during, and after the pandemic. “Kilig” jumped during the pandemic and then eased, “gigil” held fairly steady, and “lah” kept growing. They also spread differently: “gigil” lives in long reply chains, while “kilig” travels by retweet. The aim is a method for tracing how new English words take hold online.",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "/presentations/lexical-innovations-sea-english-social-media-2025.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Governance Design for the Philippines’ Pax Silica Economic Security Zone",
+    "slug": "governance-design-for-the-philippines-pax-silica-economic-security-zone",
+    "type": "Forthcoming",
+    "year": "Forthcoming",
+    "authors": "Catapang, J.K.",
+    "venue": "Tokyo University of Foreign Studies, 2026",
+    "status": "Working paper",
+    "topics": [
+      "AI ethics & governance"
+    ],
+    "word": "zone",
+    "plain": "In 2026 the Philippines agreed to host the first site of Pax Silica, a US-led supply-chain alliance for AI hardware, on former US base land in Tarlac. Written in July 2026, before the framework agreement expected that November, this paper argues for going ahead only on conditions. Money can cover some costs and engineering can reduce others, but lost ancestral land or a ruined aquifer can’t be bought back. So it proposes settling those limits first, and drafts twelve provisions to write into the deal.",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "/publications/pax-silica-esz-2026.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7186820"
+      }
+    ]
+  }
+]

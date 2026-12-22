@@ -3,7 +3,7 @@
 Already in the repo:
 
 - `public/robots.txt` → allows crawlers + points to the sitemap  
-- `public/sitemap.xml` → homepage + CV URL  
+- `docs/sitemap.xml` → every page, written by `npm run build`  
 - `index.html` → canonical URL, meta author/robots, Open Graph, **JSON-LD** (Person + WebSite)
 
 ## You still do (one time)
@@ -22,4 +22,4 @@ Already in the repo:
 
 ## Maintenance
 
-- When you change the site meaningfully, update `<lastmod>` in `public/sitemap.xml` and rebuild.
+- Nothing to update by hand. `npm run build` rewrites the sitemap and every page's title and description.

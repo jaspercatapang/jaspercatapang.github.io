@@ -1,0 +1,107 @@
+[
+  {
+    "id": "tangled",
+    "word": "tangled",
+    "area": "Safety",
+    "title": "Orthogonality Is Not Disentanglement: Read Concepts with Filters, Not Patterns",
+    "shortVenue": "Submitted",
+    "pdf": "/publications/orthogonality-is-not-disentanglement.pdf",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/jcatapang/car-orthogonality"
+      }
+    ],
+    "plain": "Researchers often check whether two concepts inside a language model, such as gender and profession, are kept apart by testing whether their directions sit at a right angle. Auditing 14 models on biographies where gender and profession are unrelated by design, this paper shows that the usual concept vectors still report a link between them, even after being made perpendicular. Separating them using how the model’s activations actually vary removes most of this false link.",
+    "limits": "Above 3B parameters, all but one of the models come from the Qwen family. No vector tested gave selective control over what a model outputs.",
+    "citation": "Catapang, J.K. (submitted). Orthogonality Is Not Disentanglement: Read Concepts with Filters, Not Patterns."
+  },
+  {
+    "id": "disagree",
+    "word": "disagree",
+    "area": "Safety",
+    "title": "When Image and Text Disagree: Cross-Modal Evidence Conflict in Multimodal Retrieval-Augmented Generation",
+    "shortVenue": "MAGMaR @ACL, 2026",
+    "pdf": "/publications/when-image-text-disagree-magmar-acl-2026.pdf",
+    "links": [
+      {
+        "label": "Benchmark",
+        "url": "https://github.com/jaspercatapang/cmc-bench"
+      },
+      {
+        "label": "Poster",
+        "url": "/posters/when-image-text-disagree-magmar-acl-2026-poster.pdf"
+      }
+    ],
+    "plain": "Multimodal RAG feeds language models both retrieved text and images; when those sources disagree, answers can collapse or hallucinate. CMC-Bench stress-tests open vision-language models with controlled conflicts (facts, time, entities, detail level) between modalities. Models lose a large chunk of accuracy under conflict, often “lean” on text even when the image is right, and lumping “refused to answer” together with “made something up” hides very different failure modes, so evaluations should track abstention versus fabrication separately.",
+    "limits": "The conflicts are built from templates, in English, and mostly use charts. The models are small and 4-bit. An AI judged the answers, and that judge has not been validated against people yet.",
+    "citation": "Catapang, J.K. (July 2026). When Image and Text Disagree: Cross-Modal Evidence Conflict in Multimodal Retrieval-Augmented Generation. Proceedings of the 2nd Workshop on Multimodal Augmented Generation via MultimodAl Retrieval (MAGMaR 2026). San Diego, California, USA. pp. 1-10. ACL."
+  },
+  {
+    "id": "gates",
+    "word": "gates",
+    "area": "Safety",
+    "title": "Building the Ethical AI Framework of the Future: From Philosophy to Practice",
+    "shortVenue": "AI and Ethics, 2026",
+    "pdf": "/publications/ethical-ai-framework-2026.pdf",
+    "links": [
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.1007/s43681-026-01003-8"
+      }
+    ],
+    "plain": "High-level AI ethics guidelines exist (EU AI Act, IEEE standards, NIST risk framework), but teams still struggle to turn values into day-to-day checks. This article lays out an “ethics-by-design” control stack across the whole ML lifecycle (data, training, deployment, and monitoring) with three kinds of gates at each stage: numeric quality and safety metrics, legal and procedural compliance, and environmental budgets (energy, water). It maps those gates to concrete triggers, audits, and CI/CD hooks so ethics is closer to engineering than to slogans.",
+    "limits": "This is a design with a preregistered evaluation plan. It has not been shown to beat existing approaches, and the paper says so.",
+    "citation": "Catapang, J.K. (2026). Building the Ethical AI Framework of the Future: From Philosophy to Practice. AI and Ethics, 6, 150. DOI: 10.1007/s43681-026-01003-8"
+  },
+  {
+    "id": "ornot",
+    "word": "plural",
+    "area": "Language",
+    "title": "Asymmetrical Pluralism and the Normative Power of Artificial Intelligence in Asian Englishes",
+    "shortVenue": "Asian Englishes, 2026",
+    "pdf": "/publications/asymmetrical-pluralism-normative-power-ai-asian-englishes.pdf",
+    "links": [
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.1080/13488678.2026.2685377"
+      },
+      {
+        "label": "Data",
+        "url": "https://doi.org/10.6084/m9.figshare.31354009"
+      }
+    ],
+    "plain": "The paper leads with a concrete case: Singapore English “Can or not?” being smoothed into something like “Is it possible?” That is not just copy-editing. It is a normative judgment, automated and at scale. Frontier chatbots are becoming everyday gatekeepers of “good” English, but they do not treat all varieties equally. This study uses critical discourse analysis on a corpus of interactions with GPT-5.1, Claude Opus 4.5, and Gemini 3 Pro across Singapore, Indian, Philippine, and Japanese English (alongside American and British norms). It shows how models often recast Asian English features as errors to fix, privileging globally dominant varieties in data and behavior. Many Englishes can appear in use, then, while normative authority stays sharply uneven, a pattern the paper calls asymmetrical pluralism.",
+    "limits": "It covers four Asian Englishes, 240 interactions, and default behavior only. These systems change often, so the findings are time-sensitive.",
+    "citation": "Catapang, J.K. (2026). Asymmetrical Pluralism and the Normative Power of Artificial Intelligence in Asian Englishes. Asian Englishes. DOI: 10.1080/13488678.2026.2685377"
+  },
+  {
+    "id": "migrate",
+    "word": "migrate",
+    "area": "Language",
+    "title": "Language, Migration, and ChatGPT",
+    "shortVenue": "Journal of Modern Languages, 2025",
+    "pdf": "/publications/language-migration-chatgpt-2025.pdf",
+    "links": [
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.22452/jml.vol35no2.9"
+      }
+    ],
+    "plain": "Migrants increasingly use tools like ChatGPT for real-life tasks, such as filling out forms, understanding doctors, and everyday chat, where mistakes carry real consequences. The article argues these models both widen access (instant drafting, translation-like help) and introduce new risks: wrong advice, bias, impersonation, and opaque decisions, especially for people short on time or institutional support. Automation also pressures migrant-heavy service jobs. It closes by treating digital literacy about what ChatGPT can and cannot do as part of integration policy, not an optional extra.",
+    "limits": "The conversations are examples that support an argument, not a measured error rate.",
+    "citation": "Catapang, J.K., Borlongan, A.M., & Go, M.A.C. (2025). Language, Migration, and ChatGPT. Journal of Modern Languages, 35(2), 167–189. https://doi.org/10.22452/jml.vol35no2.9"
+  },
+  {
+    "id": "conyo",
+    "word": "conyo",
+    "area": "Language",
+    "title": "Conyo English",
+    "shortVenue": "Journal of English and Applied Linguistics, in press",
+    "pdf": "/publications/conyo-english.pdf",
+    "links": [],
+    "plain": "Conyo English is the English-Tagalog code-switching style of private-university youth in Metro Manila, often mocked as inauthentic. Using 12.8 hours of peer conversation recorded by 45 students, this paper describes its sound patterns (including a recurring “conyo contour”), the Tagalog particles and verb forms inserted into English sentences, and a gradient of “conyoness” that varies by speaker. It argues Conyo is an enregistered sociolect, a sign that Philippine English is moving from stabilization toward differentiation.",
+    "limits": "It is based on 45 students from four Metro Manila universities, so it describes that group, not everyone who gets called conyo.",
+    "citation": "Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S. (in press). Conyo English. Journal of English and Applied Linguistics. De La Salle University."
+  }
+]
