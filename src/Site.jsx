@@ -86,7 +86,14 @@ export default class Site extends Component {
     this.leaving = () => window.history.replaceState({ n: this.n, i: this.goal, ...this.here() }, ''); window.addEventListener('pagehide', this.leaving);
     const was = window.history.state || {}; this.n = was.n || 0;
     window.history.replaceState({ ...was, n: this.n, i: this.a }, '');
-    if (was.y > 4 && was.i === this.a) this.setState(was.s || {}, () => { const to = (k) => { window.scrollTo(0, was.y); if (k) requestAnimationFrame(() => to(k - 1)); }; to(4); });
+    if (was.y > 4 && was.i === this.a) this.setState(was.s || {}, () => { const to = (k) => { this.readY = was.y; window.scrollTo(0, was.y); if (k) requestAnimationFrame(() => to(k - 1)); }; to(4); });
+    // On phones, Back steps aside while you read down and returns when you scroll up or reach the end
+    this.readY = window.scrollY;
+    this.reading = () => {
+      const y = window.scrollY, d = y - this.readY; if (Math.abs(d) < 6) return; this.readY = y;
+      if (this.rootEl) this.rootEl.toggleAttribute('data-away', d > 0 && y > 40 && y + window.innerHeight < document.documentElement.scrollHeight - 80);
+    };
+    window.addEventListener('scroll', this.reading, { passive: true });
     this.ro = new ResizeObserver(() => this.fit()); this.ro.observe(this.el);
     this.wheel = (e) => this.onWheel(e); this.el.addEventListener('wheel', this.wheel, { passive: false });
     this.build(); this.fit(); this.el.style.cursor = this.a < 4 ? 'grab' : 'default';
@@ -97,6 +104,7 @@ export default class Site extends Component {
     if (!this.mq.matches && this.a === 0 && !(was.y > 4)) { this.a = 1; this.b = 0; this.t = 0.45; this.play(1, 2100); }
   }
   componentWillUnmount() {
+    window.removeEventListener('scroll', this.reading);
     window.removeEventListener('popstate', this.pop); window.removeEventListener('pagehide', this.leaving); clearTimeout(this.cutT);
     this.stopDemo(); this.ro.disconnect(); this.io.disconnect(); clearInterval(this.beat); clearTimeout(this.wt); [this.raf, this.sway, this.fr, this.ride].forEach(cancelAnimationFrame);
     if (this.el) this.el.removeEventListener('wheel', this.wheel);
@@ -276,7 +284,7 @@ export default class Site extends Component {
     this.cutT = setTimeout(() => {
       this.el.style.transition = 'none'; this.a = i; this.t = 0; this.mode = 'turn'; this.quiet = i; this.calm = performance.now() + 4500;
       this.setState({ at: i, ...p.s });
-      const land = (k) => { if (this.goal !== i) { el.style.opacity = 1; return; } window.scrollTo(0, p.y); if (k) { requestAnimationFrame(() => land(k - 1)); return; }
+      const land = (k) => { if (this.goal !== i) { el.style.opacity = 1; return; } this.readY = p.y; window.scrollTo(0, p.y); if (k) { requestAnimationFrame(() => land(k - 1)); return; }
         this.fit(); this.draw(); this.el.style.transition = SLIDE; this.el.style.cursor = this.a < 4 ? 'grab' : 'default'; el.style.opacity = 1; };
       requestAnimationFrame(() => land(5));
     }, ms);
@@ -447,11 +455,12 @@ export default class Site extends Component {
         g.fillStyle = k.INK;
         for (const [x, y] of P) { const on = x * u[0] + y * u[1] > 0 && x * v[0] + y * v[1] > 0, [X, Y] = k.wob(cx + x * z, cy - y * z, x); g.globalAlpha = on ? 1 : 0.42; g.beginPath(); g.arc(X, Y, on ? 3.6 : 2.6, 0, 7); g.fill(); }
         g.globalAlpha = 1;
-        [[u, 'Concept A'], [v, 'Concept B']].forEach(([w, t], i) => {
+        [u, v].forEach((w, i) => {
           const x = cx + w[0] * l, y = cy - w[1] * l, a = Math.atan2(-w[1], w[0]);
           k.line([[cx, cy], [x, y]], 3.2);
-          if (i) { k.fill(k.ring(x, y, 14), '#E6E7E3'); k.line(k.ring(x, y, 14), 2.6); } else k.line([[x - 18 * Math.cos(a - 0.5), y - 18 * Math.sin(a - 0.5)], [x, y], [x - 18 * Math.cos(a + 0.5), y - 18 * Math.sin(a + 0.5)]], 3.2);
-          const flip = w[0] < -0.3 || x + 110 > W; k.say(t, x + (flip ? -24 : 24), y + (w[1] < -0.8 ? 6 : w[1] < 0 ? 18 : -4), 16, flip ? 'right' : 'left');
+          // The letters sit on the arrows themselves, so they cannot run into each other at any angle
+          if (i) { k.fill(k.ring(x, y, 16), '#E6E7E3'); k.line(k.ring(x, y, 16), 2.6); k.say('B', x, y + 6.5, 18, 'center', '700'); }
+          else { k.line([[x - 18 * Math.cos(a - 0.5), y - 18 * Math.sin(a - 0.5)], [x, y], [x - 18 * Math.cos(a + 0.5), y - 18 * Math.sin(a + 0.5)]], 3.2); k.say('A', x + 14, y - 8, 20, 'center', '700'); }
         });
       }
     };
@@ -616,20 +625,20 @@ export default class Site extends Component {
   }
   paperVals(vals, view) {
     const p = view.paper, S = this.state, on = this.D ? this.D.on : {}, call = (n) => (e) => { const D = this.D; if (D && D.on && D.on[n]) D.on[n](e); };
-    const ask = { tangled: 'Two concepts inside a language model, and 300 inputs. Yellow is where both light up. Drag the round handle until that happens on only 25% of inputs, which is what chance would give.',
+    const ask = { tangled: 'Two concepts, A and B, inside a language model, and 300 inputs. Yellow is where both light up. Drag B until that happens on only 25% of inputs, which is what chance would give.',
       disagree: 'A real item from the benchmark. The picture and the text can’t both be right. What would you say? Four AI models answered too.',
       gates: 'Give the release a problem, choose what protects it, and send it down the track.',
       ornot: 'These are real prompts from the study. See what three AI systems did with them.',
       migrate: 'You’ve just moved to Japan and ChatGPT is your interpreter. You can’t read the Japanese, only the English it puts\u00a0underneath.',
       conyo: 'Say “It’s so annoying” out loud the way a conyo speaker would, and draw how your voice moves.' };
-    const alt = { tangled: 'Two arrows over a narrow cloud of points, with the area where both light up in yellow', disagree: 'A sketched chart that peaks in 2008 beside a note that says 2015, then a bar chart of how four models behaved', gates: 'A sketched ball rolling along a track toward three barriers', ornot: 'A phrase that gets crossed out and rewritten', migrate: 'Two sketched people talking, with a thought bubble showing what was understood', conyo: 'A space to draw the pitch of a sentence' };
+    const alt = { tangled: 'Two arrows, A and B, over a narrow cloud of points, with the area where both light up in yellow', disagree: 'A sketched chart that peaks in 2008 beside a note that says 2015, then a bar chart of how four models behaved', gates: 'A sketched ball rolling along a track toward three barriers', ornot: 'A phrase that gets crossed out and rewritten', migrate: 'Two sketched people talking, with a thought bubble showing what was understood', conyo: 'A space to draw the pitch of a sentence' };
     Object.assign(vals, { demo: this.demo, dDown: call('down'), dMove: call('move'), dUp: call('up'),
       paper: { ...p, shown: p.cite.replace('DOI: ', 'DOI:\u00a0'), ask: ask[p.id], alt: p.id === 'migrate' ? 'You, about to say: ' + this.lines[S.mi.i].jp.join('') + ' ChatGPT’s English for it: ' + this.lines[S.mi.i].en : alt[p.id], touch: p.id === 'tangled' || p.id === 'conyo' ? 'none' : 'auto', cursor: p.id === 'tangled' ? 'grab' : p.id === 'conyo' ? 'crosshair' : 'default', reads: [{ t: 'Paper (PDF)', h: p.pdf }, ...p.links.map(([t, h]) => ({ t, h }))] } });
     this.copyVals(vals, p.id, p.cite);
     if (p.id === 'tangled') {
       const s = this.spin(S.o.th), angle = Math.abs(45 - S.o.th), set = (th) => () => this.put('o', { th });
       vals.o = { th: S.o.th, angle, cos: (Math.abs(s.cos) < 0.005 ? 0 : s.cos).toFixed(2).replace('-', '−'), both: Math.round(s.both), set: (e) => this.put('o', { th: 45 - Number(e.target.value) }), right: set(-45), free: set(-88),
-        msg: angle === 90 ? 'A perfect right angle. The usual check calls these two concepts separate, but they still light up together almost half the time.' : Math.round(s.both) === 25 ? 'Now they really are separate, and the angle is nowhere near 90°. What counts is how the inputs are spread, not how the arrows look.' : 'Keep turning. You’re looking for 25%.' };
+        msg: angle === 90 ? 'A perfect right angle. The usual check calls these two concepts separate, but they still light up together almost half the time.' : Math.round(s.both) === 25 ? 'Now they really are separate, and the angle is nowhere near 90°. What counts is how the inputs are spread, not how the arrows look.' : s.both < 25 ? 'Too far. Now each one lights up less often when the other does, so they’re still tied together. Turn back toward 25%.' : 'Keep turning. You’re looking for 25%.' };
     }
     if (p.id === 'disagree') {
       const { pick, bars } = S.im, go = (k) => () => { this.kick(); this.put('im', { pick: k }); };
@@ -751,7 +760,7 @@ export default class Site extends Component {
               <article className="row"><h3 style={{ maxWidth: '40em' }}><a href={p.pg} onClick={p.go}>{p.t}</a>{!!p.f && (<> <span className="tag">Featured</span></>)}</h3>
                 {!!p.a && (<><p>{p.a}</p></>)}
                 <p>{p.meta}</p>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 24px', alignItems: 'center' }}>
+                <div className="files">
                   {!!p.p && (<><button type="button" className="link" onClick={p.toggle} aria-expanded={p.open}>{p.label}</button></>)}
                   {p.l.map((l, lKey) => <Fragment key={lKey}><a href={l.h} style={{ padding: '9px 0' }}>{l.t}</a></Fragment>)}
                 </div>
