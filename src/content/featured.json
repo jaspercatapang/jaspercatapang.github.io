@@ -101,11 +101,16 @@
     "word": "conyo",
     "area": "Language",
     "title": "Conyo English",
-    "shortVenue": "Journal of English and Applied Linguistics, in press",
+    "shortVenue": "Journal of English and Applied Linguistics, 2026",
     "pdf": "/publications/conyo-english.pdf",
-    "links": [],
+    "links": [
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.59588/2961-3094.1187"
+      }
+    ],
     "plain": "Conyo English is the English-Tagalog code-switching style of private-university youth in Metro Manila, often mocked as inauthentic. Using 12.8 hours of peer conversation recorded by 45 students, this paper describes its sound patterns (including a recurring “conyo contour”), the Tagalog particles and verb forms inserted into English sentences, and a gradient of “conyoness” that varies by speaker. It argues Conyo is an enregistered sociolect, a sign that Philippine English is moving from stabilization toward differentiation.",
     "limits": "It is based on 45 students from four Metro Manila universities, so it describes that group, not everyone who gets called conyo.",
-    "citation": "Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S. (in press). Conyo English. Journal of English and Applied Linguistics. De La Salle University."
+    "citation": "Borlongan, A.M., Catapang, J.K., Samejon, K., & Asamura, S. (2026). Conyo English. Journal of English and Applied Linguistics, 5(2), Article 3. DOI: 10.59588/2961-3094.1187"
   }
 ]

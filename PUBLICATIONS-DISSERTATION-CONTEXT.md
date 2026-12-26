@@ -57,17 +57,17 @@ When a speaker of Singapore English types 'Can or not?' into an AI writing assis
 
 ## 2. Conyo English
 
-**Status:** In press  
-**Authors:** Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S.  
+**Status:** Published  
+**Authors:** Borlongan, A.M., Catapang, J.K., Samejon, K., & Asamura, S.  
 **Affiliations:** *Not in repository metadata — see the published article.*  
 **Venue:** Journal of English and Applied Linguistics  
-**Publication date (as listed on site):** In press  
+**Publication date (as listed on site):** 2026  
 **Dissertation relevance (heuristic rank):** 98/100  
-**APA-style reference (plain text):** Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S. (in press). Conyo English . Journal of English and Applied Linguistics. De La Salle University.  
+**APA-style reference (plain text):** Borlongan, A.M., Catapang, J.K., Samejon, K., & Asamura, S. (2026). Conyo English. Journal of English and Applied Linguistics, 5(2), Article 3. DOI: 10.59588/2961-3094.1187  
 
 **Abstract:**
 
-*No PDF-linked abstract in repository for this item (e.g. in press without portfolio PDF yet).*
+*Abstract not copied here yet. See the published article: https://doi.org/10.59588/2961-3094.1187*
 
 ---
 

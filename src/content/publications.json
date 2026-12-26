@@ -79,11 +79,10 @@
   {
     "title": "Conyo English",
     "slug": "conyo-english",
-    "type": "Forthcoming",
-    "year": "Forthcoming",
-    "authors": "Borlongan, A.M., Catapang, J.K., Samejon, K., Asamura, S.",
-    "venue": "Journal of English and Applied Linguistics, DLSU",
-    "status": "In press",
+    "type": "Published",
+    "year": "2026",
+    "authors": "Borlongan, A.M., Catapang, J.K., Samejon, K., & Asamura, S.",
+    "venue": "Journal of English and Applied Linguistics",
     "topics": [
       "World Englishes",
       "Computational sociolinguistics"
@@ -93,6 +92,10 @@
       {
         "label": "PDF",
         "url": "/publications/conyo-english.pdf"
+      },
+      {
+        "label": "Journal page",
+        "url": "https://doi.org/10.59588/2961-3094.1187"
       }
     ]
   },
